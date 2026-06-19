@@ -1,0 +1,6 @@
+@NexusHR_HostAddress = http://localhost:5293
+
+GET {{NexusHR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\dashboard.css",
+      "PackagePath": "staticwebassets\\css\\dashboard.css"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\login.css",
+      "PackagePath": "staticwebassets\\css\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\user.png",
+      "PackagePath": "staticwebassets\\images\\user.png"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\asistencias.js",
+      "PackagePath": "staticwebassets\\js\\asistencias.js"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\dashboard.js",
+      "PackagePath": "staticwebassets\\js\\dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\empleados.js",
+      "PackagePath": "staticwebassets\\js\\empleados.js"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\usuarios.js",
+      "PackagePath": "staticwebassets\\js\\usuarios.js"
+    },
+    {
+      "Id": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\vacaciones.js",
+      "PackagePath": "staticwebassets\\js\\vacaciones.js"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.NexusHR.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.NexusHR.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.NexusHR.props",
+      "PackagePath": "build\\NexusHR.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.NexusHR.props",
+      "PackagePath": "buildMultiTargeting\\NexusHR.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.NexusHR.props",
+      "PackagePath": "buildTransitive\\NexusHR.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

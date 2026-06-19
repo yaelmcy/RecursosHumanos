@@ -1,0 +1,2948 @@
+{
+  "Version": 1,
+  "Hash": "fe9rjp2EylOW1OiOqWJxVR+59+b/wFFr5QIkeoDg5Gs=",
+  "Source": "NexusHR",
+  "BasePath": "_content/NexusHR",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "NexusHR\\wwwroot",
+      "Source": "NexusHR",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\anbbpzzhfo-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/empleados#[.{fingerprint=4aiy49iykp}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\empleados.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\empleados.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\c8a0wg8viz-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "css/dashboard#[.{fingerprint=4aiy49iykp}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\dashboard.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\dashboard.css"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\fsgbinrq2l-093rcoep7z.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "css/site#[.{fingerprint=093rcoep7z}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "glhb1hmvfz",
+      "Integrity": "LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\ithhp3ruoa-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "css/login#[.{fingerprint=4aiy49iykp}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\login.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\login.css"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\n5kpnf85yq-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/vacaciones#[.{fingerprint=4aiy49iykp}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\vacaciones.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\vacaciones.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\szw749qwbf-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/asistencias#[.{fingerprint=4aiy49iykp}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\asistencias.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\asistencias.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\v7one7v5jv-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/dashboard#[.{fingerprint=4aiy49iykp}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\dashboard.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\dashboard.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\z85k0s4bfv-4aiy49iykp.gz",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/usuarios#[.{fingerprint=4aiy49iykp}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\usuarios.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tvy8masx21",
+      "Integrity": "Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\usuarios.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\dashboard.css",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "css/dashboard#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\dashboard.css"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\login.css",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "css/login#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\login.css"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\site.css",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "093rcoep7z",
+      "Integrity": "zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\logo.png",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "images/logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\logo.png"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\user.png",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "images/user#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\user.png"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\asistencias.js",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/asistencias#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\asistencias.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\dashboard.js",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/dashboard#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\dashboard.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\empleados.js",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/empleados#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\empleados.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\usuarios.js",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/usuarios#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\usuarios.js"
+    },
+    {
+      "Identity": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\vacaciones.js",
+      "SourceId": "NexusHR",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\",
+      "BasePath": "_content/NexusHR",
+      "RelativePath": "js/vacaciones#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4aiy49iykp",
+      "Integrity": "DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\vacaciones.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/dashboard.4aiy49iykp.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\c8a0wg8viz-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/dashboard.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/dashboard.4aiy49iykp.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\dashboard.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/dashboard.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/dashboard.4aiy49iykp.css.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\c8a0wg8viz-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/dashboard.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "css/dashboard.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\c8a0wg8viz-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/dashboard.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\dashboard.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/dashboard.css.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\c8a0wg8viz-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.4aiy49iykp.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\ithhp3ruoa-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.4aiy49iykp.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.4aiy49iykp.css.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\ithhp3ruoa-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\ithhp3ruoa-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.css.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\ithhp3ruoa-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.093rcoep7z.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\fsgbinrq2l-093rcoep7z.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003846153846"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "259"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:08:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "093rcoep7z"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.093rcoep7z.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "504"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:08:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "093rcoep7z"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.093rcoep7z.css.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\fsgbinrq2l-093rcoep7z.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "259"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:08:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "093rcoep7z"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\fsgbinrq2l-093rcoep7z.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003846153846"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "259"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:08:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "504"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:08:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zKqfy5vTkxuBF0XIkxQfCMKXMLyGanPzho++ANdZGx4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\fsgbinrq2l-093rcoep7z.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "259"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:08:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LC35fHM+SROUVVaqKPLO5RGPTP+1P4uaXxHRWQ9fGVY="
+        }
+      ]
+    },
+    {
+      "Route": "images/logo.4aiy49iykp.png",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:05:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "images/logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "images/logo.png",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:05:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "images/user.4aiy49iykp.png",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\user.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:05:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "images/user.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "images/user.png",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\images\\user.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:05:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/asistencias.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\szw749qwbf-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/asistencias.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/asistencias.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\asistencias.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/asistencias.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/asistencias.4aiy49iykp.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\szw749qwbf-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/asistencias.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/asistencias.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\szw749qwbf-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/asistencias.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\asistencias.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/asistencias.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\szw749qwbf-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/dashboard.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\v7one7v5jv-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/dashboard.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/dashboard.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\dashboard.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/dashboard.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/dashboard.4aiy49iykp.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\v7one7v5jv-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/dashboard.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/dashboard.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\v7one7v5jv-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/dashboard.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\dashboard.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/dashboard.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\v7one7v5jv-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/empleados.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\anbbpzzhfo-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/empleados.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/empleados.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\empleados.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/empleados.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/empleados.4aiy49iykp.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\anbbpzzhfo-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/empleados.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/empleados.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\anbbpzzhfo-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/empleados.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\empleados.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/empleados.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\anbbpzzhfo-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:03:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/usuarios.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\z85k0s4bfv-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/usuarios.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/usuarios.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\usuarios.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/usuarios.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/usuarios.4aiy49iykp.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\z85k0s4bfv-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/usuarios.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/usuarios.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\z85k0s4bfv-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/usuarios.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\usuarios.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/usuarios.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\z85k0s4bfv-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/vacaciones.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\n5kpnf85yq-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/vacaciones.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/vacaciones.4aiy49iykp.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\vacaciones.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/vacaciones.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/vacaciones.4aiy49iykp.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\n5kpnf85yq-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4aiy49iykp"
+        },
+        {
+          "Name": "label",
+          "Value": "js/vacaciones.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    },
+    {
+      "Route": "js/vacaciones.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\n5kpnf85yq-4aiy49iykp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006756756757"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/vacaciones.js",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\wwwroot\\js\\vacaciones.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DHl6VsU9jDgQT3GmsjpTASQRBojAmmQzmY5DCSkJ/fc="
+        }
+      ]
+    },
+    {
+      "Route": "js/vacaciones.js.gz",
+      "AssetFile": "C:\\Users\\yaelm\\source\\repos\\NexusHR\\NexusHR\\obj\\Debug\\net9.0\\compressed\\n5kpnf85yq-4aiy49iykp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "147"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Jun 2026 22:04:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z19Z4Q43etyEmLmdjJVoC0gGkYRs5yzYeEmyA+cYtOM="
+        }
+      ]
+    }
+  ]
+}
